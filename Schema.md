@@ -1,7 +1,7 @@
-**# Fullstack project Database Schema**
+# **Fullstack project Database Schema**
 
-**## `users`**
-**column name       | data type | details**
+## `users`
+column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `username`        | string    | not null, indexed, unique
@@ -19,8 +19,8 @@
 - has many likes through photos 
 - has many comments through photos 
 
-**## `photos`**
-**column name       | data type | details**
+## `photos`
+column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `title`           | string    | not null
@@ -37,8 +37,8 @@
 - has many comments 
 
 
-**## `likes`**
-**column name       | data type | details**
+## `likes`
+column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `user_id`         | integer   | not null, indexed, foreign_key
@@ -51,8 +51,8 @@
 - belongs to photo 
 
 
-**## `comments`**
-**column name       | data type | details**
+## `comments`
+column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `user_id`         | integer   | not null, indexed, foreign_key
@@ -65,8 +65,8 @@
 - index on photo_id, unique_true
 - belongs to photo 
 
-**## `tags`**
-**column name       | data type | details**
+## `tags`
+column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `name`            | string    | not null
