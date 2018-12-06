@@ -1,4 +1,4 @@
-# **Fullstack project Database Schema**
+# **Selfpx Database Schema**
 
 ## `users`
 column name       | data type | details
