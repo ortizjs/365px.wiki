@@ -24,7 +24,7 @@ column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `title`           | string    | not null
-`content`         | string    | not null
+`image_url`       | string    | not null
 `category`        | string    | not null, indexed, foreign_key
 `photographer_id` | string    | not null, indexed, unique ##users
 `created_at`      | datetime  | not null
