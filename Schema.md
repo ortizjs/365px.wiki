@@ -1,4 +1,4 @@
-# **Selfpx Database Schema**
+# **Mypx Database Schema**
 
 ## `users`
 column name       | data type | details
@@ -13,11 +13,8 @@ column name       | data type | details
 `created_at`      | datetime  | not null
 `modified_at`     | datetime  | not null
 
-- index on username, unique true.
-- index on season_token, unique_true
-- has many photos 
-- has many likes through photos 
-- has many comments through photos 
+- index on username, unique: true
+- index on session_token, unique_true
 
 ## `photos`
 column name       | data type | details
@@ -30,11 +27,9 @@ column name       | data type | details
 `created_at`      | datetime  | not null
 `modified_at`     | datetime  | not null
 
-- photographer_id references user 
-- index on photographer_id, unique true
+- photographer_id references users
+- index on photographer_id
 - index on category 
-- has many likes 
-- has many comments 
 
 
 ## `likes`
@@ -48,7 +43,9 @@ column name       | data type | details
 
 - index on user_id, foreign_key, unique true 
 - index on photo_id, foreign_key, unique_true
-- belongs to photo 
+- user_id references users
+- photo_id references photos
+
 
 
 ## `comments`
@@ -63,7 +60,9 @@ column name       | data type | details
 
 - index on user_id, unique true
 - index on photo_id, unique_true
-- belongs to photo 
+- user_id references users
+- photo_id references photos
+
 
 ## `tags`
 column name       | data type | details
@@ -77,4 +76,6 @@ column name       | data type | details
 
 - index on user_id, unique true
 - index on photo_id, unique_true
-- belongs to photo
+- user_id references users
+- photo_id references photos
+
