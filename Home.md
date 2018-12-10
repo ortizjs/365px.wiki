@@ -7,5 +7,5 @@ Welcome to the 365px wiki!
 + [MVP List](mvp-list)
 + [Schema](schema)
 + [Frontend Routes and Components](frontend-routes)
-+ [Backend routes](backend-routes)
++ [Backend Routes](backend-routes)
 + [Sample State](sample-state)
