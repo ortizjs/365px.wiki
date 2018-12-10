@@ -10,7 +10,7 @@
    *  `GET /api/session` (Login)
    *  `POST /api/session` (Logout)
 ## `photos`
-   *  `GET /api/photos` (Photos)
+   *  `GET /api/photos` (Photos index)
    *  `GET /api/photos/:id` (Single photo)
    *  `POST /api/photos` (Upload photo)
    *  `PATCH /api/photos` (Edit photo)
