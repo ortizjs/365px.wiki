@@ -33,7 +33,7 @@
    - Logged in users can tag their own photos when posting
 
 ## 9. Bonus: Discover
-   - Logged in users can navigate around discover feature 
+   - Logged in users can navigate around discover feature and see different photos
 
 ## 10. Bonus: Notifications
    - Logged in users get live notifications as part of main navigation bar
