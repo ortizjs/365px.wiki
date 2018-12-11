@@ -27,7 +27,7 @@
         fileName: "my_first_picture",
         location: "backend",
         likes: 100
-        tags: ["first_one", "only_one"]
+        tagsId: [1,2,3]
       },
       2: {
         id: 2,
@@ -36,7 +36,7 @@
         fileName: "beets_picture",
         location: "my_farm",
         likes: 10
-        tags: ["beets", "yum", "nature"]
+        tagsId: [4,5,7]
       }
     }
   },
