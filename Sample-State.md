@@ -4,18 +4,18 @@
     users: {
       1: {
         id: 1,
-        username: "jimmbo_123",
+        userName: "jimmbo_123",
         email: "jimmy_h123@gmail.com",
-        first_name: "Jim",
-        last_name: "Halpert",
+        firstName: "Jim",
+        lastName: "Halpert",
         followersIds: [2, 3]
       },
       2: {
         id: 2,
-        username: "DwigthKSchrute",
+        userName: "DwigthKSchrute",
         email: "second_one@gmail.com",
-        first_name: "Dwight",
-        last_name: "Schrute",
+        firstName: "Dwight",
+        lastName: "Schrute",
         followersIds: [3, 4]
       }
     },
