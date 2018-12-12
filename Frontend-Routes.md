@@ -1,32 +1,32 @@
-- Root
-    - App
-         - NavBar
-         - Feed (Main component)
-         - Footer
-- /
-  - Main
+- `Root`
+    - `App`
+         - `NavBar`
+         -  Feed (Main component)
+         - `Footer`
+- `/`
+  - `Main`
 
-- /login
-  - SessionForm
+- `/login`
+  - `SessionForm`
 
-- /signup
-  - SessionForm
+- `/signup`
+  - `SessionForm`
 
-- /feed
-  - PhotoIndex
-    - PhotoIndexItem
+- `/feed`
+  - `PhotoIndex`
+    - `PhotoIndexItem`
 
-- /users/:userId
-  - ProfileComponent
-  - PhotoIndex
-    - PhotoIndexItem
+- `/users/:userId`
+  - `ProfileComponent`
+  - `PhotoIndex`
+    - `PhotoIndexItem`
 
-- /photos/new
-  - PhotoForm
+- `/photos/new`
+  - `PhotoForm`
 
-- /photos/:photoId
-  - PhotShow
+- `/photos/:photoId`
+  - `PhotShow`
 
-- /photos/:photoId/edit
-  - PhotoForm
+- `/photos/:photoId/edit`
+  - `PhotoForm`
 
