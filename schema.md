@@ -32,6 +32,21 @@ column name       | data type | details
 - index on category 
 
 
+## `follows`
+column name       | data type | details
+------------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`user_id`         | integer   | not null, indexed, foreign_key
+`photo_id`        | integer   | not null, indexed, foreign_key
+`created_at`      | datetime  | not null
+`modified_at`     | datetime  | not null
+
+- index on user_id, foreign_key, unique true 
+- index on photo_id, foreign_key, unique_true
+- user_id references users
+- photo_id references photos
+
+
 ## `likes`
 column name       | data type | details
 ------------------|-----------|-----------------------
