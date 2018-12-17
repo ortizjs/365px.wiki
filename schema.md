@@ -22,14 +22,13 @@ column name       | data type | details
 `id`              | integer   | not null, primary key
 `title`           | string    | not null
 `image_url`       | string    | not null
-`category`        | string    | not null, indexed, foreign_key
+`category`        | string    | not null
 `photographer_id` | string    | not null, indexed, unique ##users
 `created_at`      | datetime  | not null
 `modified_at`     | datetime  | not null
 
 - photographer_id references users
 - index on photographer_id
-- index on category 
 
 
 ## `follows`
