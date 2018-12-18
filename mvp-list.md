@@ -24,7 +24,7 @@
    - Logged in users can follow other users
    - Follows count is displayed for each user
 
-## 5. Home feed (12/18/2018 - 1 days)
+## 5. Home feed (12/18/2018 - 1 day)
    - Logged in users can see pictures of users they are following as part of their home feed
    - Adequate styling
    - Smooth, bug-free navigation
